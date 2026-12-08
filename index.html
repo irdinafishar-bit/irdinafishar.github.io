@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Irdina Nafisha | Data Science Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- 1. Home Page -->
+  <header id="home" class="hero">
+    <img src="profile.jpeg" alt="Irdina Nafisha Binti Mohd Shahar" class="profile-pic" />
+    <h1>Irdina Nafisha Binti Mohd Shahar</h1>
+    <p class="subtitle">
+      Data Science undergraduate at Universiti Malaya (CGPA 3.84/4.00) building predictive models, NLP applications, and interactive analytics dashboards.
+    </p>
+  </header>
+
+  <main>
+    <!-- 2. About Me -->
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p>
+        I am a third-year Bachelor of Computer Science (Data Science) student at Universiti Malaya with a strong interest in turning complex datasets into clear, practical decisions. My work spans the full data science lifecycle—from cleaning messy multi-source data and engineering domain-specific features to training machine learning models and deploying interactive web dashboards. I thrive in collaborative, fast-paced environments where analytical rigor meets real-world impact.
+      </p>
+    </section>
+
+    <!-- 3. Technical Skills -->
+    <section id="skills" class="card">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Languages &amp; Databases</h3>
+          <p>Python, SQL, Java, C++</p>
+        </div>
+        <div class="skill-group">
+          <h3>Machine Learning &amp; NLP</h3>
+          <p>Scikit-learn, XGBoost, LightGBM, CatBoost, TF-IDF, spaCy, NLTK</p>
+        </div>
+        <div class="skill-group">
+          <h3>Data Analysis &amp; Visualization</h3>
+          <p>Pandas, NumPy, Power BI, Excel (Power Query, Power Pivot), Streamlit, GitHub</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Projects -->
+    <section id="projects" class="card">
+      <h2>Projects</h2>
+
+      <div class="project">
+        <h3>Fine Particulate Matter (PM2.5) Concentration Forecasting Dashboard (In Progress)</h3>
+        <ul>
+          <li>
+            Built a leakage-free time-series pipeline on 43,800+ hourly records using chronological 80/20 splitting, hybrid gap-length imputation, and 17 cyclical and lagged meteorological features.
+          </li>
+          <li>
+            Benchmarking Ridge, Random Forest, XGBoost, and LightGBM via 10-fold cross-validation alongside a Streamlit dashboard integrating live OpenWeather API feeds and US EPA AQI alerts.
+          </li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h3>Hybrid NLP Email Spam Classifier &amp; Diagnostic Dashboard</h3>
+        <ul>
+          <li>
+            Engineered a 1,301D hybrid feature matrix combining TF-IDF (1,000D), spaCy word embeddings (300D), and WordNet lexical diversity (1D) to capture semantic and linguistic spam signals.
+          </li>
+          <li>
+            Achieved 96.66% accuracy and 97% spam precision with Random Forest, deployed inside an interactive Streamlit app for real-time spam scoring.
+          </li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h3>Early-Warning Student Outcome Prediction (OULAD)</h3>
+        <ul>
+          <li>
+            Integrated and cleaned 7 relational datasets (32,593 records) in Python, engineering temporal VLE engagement splits and applying dual-stage linear interpolation.
+          </li>
+          <li>
+            Benchmarked Hyperdimensional Computing (HDC) and Weight-Agnostic Neural Networks (WANN) against tree ensembles across RFE and Autoencoder feature paradigms.
+          </li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h3>Predicting Agricultural Crop Production by Yield Using Machine Learning</h3>
+        <ul>
+          <li>
+            Wrangled 11,000+ district-level agrofood records (data.gov.my), engineering yield ratios and log-transformed features across 135 districts and 114 crop species.
+          </li>
+          <li>
+            Benchmarked five tuned regression models, with XGBoost achieving top accuracy (R&sup2; = 0.997, MAE = 13.38t), validated via residual and LOESS diagnostics.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Education -->
+    <section id="education" class="card">
+      <h2>Education</h2>
+
+      <div class="edu-item">
+        <div class="edu-header">
+          <h3>Universiti Malaya (UM)</h3>
+          <span>Expected Graduation: 2028 | Kuala Lumpur, Malaysia</span>
+        </div>
+        <p><strong>Bachelor of Computer Science (Data Science)</strong> — Current CGPA: 3.84/4.00</p>
+        <p class="edu-detail">Honors: Dean’s List Award (Semester II 2024/2025, Semester I &amp; II 2025/2026)</p>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-header">
+          <h3>Pusat Asasi Sains Universiti Malaya (PASUM)</h3>
+          <span>2023 – 2024 | Kuala Lumpur, Malaysia</span>
+        </div>
+        <p><strong>Foundation in Physical Science</strong> — CGPA: 4.00/4.00</p>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-header">
+          <h3>SMK Seri Hartamas</h3>
+          <span>2022 | Kuala Lumpur, Malaysia</span>
+        </div>
+        <p><strong>Sijil Pelajaran Malaysia (SPM)</strong> — Academic Result: 4A+, 4A, 1A-</p>
+      </div>
+    </section>
+
+    <!-- 6. Contact Information -->
+    <section id="contact" class="card">
+      <h2>Contact Information &amp; Availability</h2>
+      <p><strong>Internship Availability:</strong> 1 Feb 2027 – 2 Jan 2028 (48-Week / 2-Semester 2u2i Data Science placement)</p>
+      <p><strong>Email:</strong> <a href="mailto:irdinafishar@gmail.com">irdinafishar@gmail.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+60129210267">+6012-9210267</a></p>
+      <p><strong>Location:</strong> Petaling Jaya, Selangor, Malaysia</p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/irdina-nafisha-mohd-shahar/" target="_blank">linkedin.com/in/irdina-nafisha-mohd-shahar</a></p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/irdinafishar-bit" target="_blank">github
